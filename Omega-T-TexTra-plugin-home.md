@@ -1,4 +1,4 @@
-==Overview==
+# Overview
 
 [http://www.omegat.org/ OmegaT] is a free and open-source translation tool that offers support for many Machine-translation service APIs. It also provides a plugin mechanism to use addition services.
 
