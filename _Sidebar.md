@@ -3,6 +3,7 @@
 
 1. [Overview](https://github.com/miurahr/omegat-textra-plugin/wiki/Home)
 2. [Usage](https://github.com/miurahr/omegat-textra-plugin/wiki/Usage)
+3. [License](https://github.com/miurahr/omegat-textra-plugin/wiki/License)
 
   
 ## 目次
