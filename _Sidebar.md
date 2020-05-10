@@ -2,8 +2,9 @@
 ## Table of Content
 
 1. [Overview](https://github.com/miurahr/omegat-textra-plugin/wiki/Project-Home)
+2. [Usage](https://github.com/miurahr/omegat-textra-plugin/wiki/Usage)
 
-
+  
 ## 目次
 
 1. [概要](https://github.com/miurahr/omegat-textra-plugin/wiki/プロジェクトホーム)
