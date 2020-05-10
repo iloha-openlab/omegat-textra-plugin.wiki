@@ -1,7 +1,7 @@
 
 ## Table of Content
 
-1. [Overview](https://github.com/miurahr/omegat-textra-plugin/wiki/Project-Home)
+1. [Overview](https://github.com/miurahr/omegat-textra-plugin/wiki/Home)
 2. [Usage](https://github.com/miurahr/omegat-textra-plugin/wiki/Usage)
 
   
