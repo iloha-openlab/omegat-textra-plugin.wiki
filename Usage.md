@@ -13,7 +13,7 @@ You need to agree NICT TexTra Service terms and get an account (username, api ke
 After logging in, access [WebAPI description](https://mt-auto-minhon-mlt.ucri.jgn-x.jp/content/mt/?q_lang_s=--&q_lang_t=--).
 And then click (i) icon which is placed right side of list, then you can see your API Key and API Secret.
 
-[[images/textra_webpage.png]]
+[[textra-webpage.png]]
 
 
 ## TexTra TLS certification
